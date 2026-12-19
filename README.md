@@ -1,13 +1,14 @@
 # Windows SOC Event Log & Incident Triage Playbook
 
-Hands-on Windows 11 VirtualBox lab documenting Windows Security audit configuration (`auditpol`), PowerShell (`Get-WinEvent`) log correlation, CSV timeline export, and SOC Level 1 incident triage[cite: 9, 10].
+Hands-on Windows 11 VirtualBox lab documenting Windows Security audit configuration (`auditpol`), PowerShell (`Get-WinEvent`) log correlation, CSV timeline export, and SOC Level 1 incident triage.
 
 ## Covered Event IDs
-* **4624 / 4625:** Successful vs. Failed Logon (`Logon Type`, `Sub Status`)[cite: 9, 10]
-* **4672:** Special Privileges Assigned (`SeDebugPrivilege`)[cite: 9, 10]
-* **4688:** Process Creation & parent-child relationships[cite: 9, 10]
-* **4720 / 4732:** Local User Creation & Group Membership[cite: 9, 10]
-* **7045:** New Service Installed[cite: 9, 10]
+* **4624 / 4625:** Successful vs. Failed Logon (`Logon Type`, `Sub Status`)
+* **4672:** Special Privileges Assigned (`SeDebugPrivilege`)
+* **4688:** Process Creation & parent-child relationships
+* **4720 / 4732:** Local User Creation & Group Membership
+* **7045:** New Service Installed
+
 
 ## MITRE ATT&CK Mapping
 | Tactic / Technique | ID | Relevance in Lab |
@@ -40,5 +41,6 @@ Hands-on Windows 11 VirtualBox lab documenting Windows Security audit configurat
         │
         ▼
 [6. SOC L1 Incident Triage]
-  scenarios/tabletop-siem-alert-triage.md & Containment
+  tabletop-siem-alert-triage.md &
+  Containment & Escalation
 
