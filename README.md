@@ -48,3 +48,4 @@ Hands-on Windows 11 VirtualBox lab documenting Windows Security audit configurat
 [6. SOC L1 Incident Triage]
   tabletop-siem-alert-triage.md &
   Containment & Escalation
+
